@@ -26,11 +26,11 @@ Radon IDE supports Expo projects starting from Expo SDK 50.
 
 <div className="compatibility">
 
-|                 | Expo SDK 50–55 | Expo SDK 56–57             | Expo SDK 58 |
-| --------------- | -------------- | -------------------------- | ----------- |
-| Expo Dev Client | <Yes/>         | <Yes/>                     | <Yes/>      |
-| Expo Prebuild   | <Yes/>         | <Yes/>                     | <Yes/>      |
-| Expo Go         | <Yes/>         | <Maybe label="iOS only" /> | <Yes/>      |
+|                 | Expo SDK 50–55 | Expo SDK 56–57             | Expo SDK 58–59 |
+| --------------- | -------------- | -------------------------- | -------------- |
+| Expo Dev Client | <Yes/>         | <Yes/>                     | <Yes/>         |
+| Expo Prebuild   | <Yes/>         | <Yes/>                     | <Yes/>         |
+| Expo Go         | <Yes/>         | <Maybe label="iOS only" /> | <Yes/>         |
 
 </div>
 
@@ -42,7 +42,7 @@ Radon IDE supports projects bootstrapped with the [React Native Community CLI](h
 
 <div className="compatibility">
 
-| 0.72  | 0.73–0.88 |
+| 0.72  | 0.73–0.89 |
 | ----- | --------- |
 | <No/> | <Yes/>    |
 
